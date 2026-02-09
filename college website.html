@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>P.O. Nahata Commerce College, Bhusawal</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header{
+    background:#0b3d91;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+/* Navigation */
+nav{
+    background:#222;
+    text-align:center;
+    padding:10px;
+}
+nav a{
+    color:white;
+    margin:15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* Hero */
+.hero{
+    background:#f2f2f2;
+    padding:40px;
+    text-align:center;
+}
+
+/* Form Section */
+.form-section{
+    width:80%;
+    margin:40px auto;
+}
+
+/* GRID FORM */
+form{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+form input,
+form select{
+    padding:10px;
+    width:100%;
+}
+
+form textarea{
+    grid-column:1/3;
+    padding:10px;
+}
+
+form button{
+    grid-column:1/3;
+    padding:12px;
+    background:#0b3d91;
+    color:white;
+    border:none;
+    font-size:16px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>P.O. Nahata Commerce College, Bhusawal</h1>
+    <p>Online Admission Portal 2026</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Courses</a>
+    <a href="#">Admission</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Welcome to Online Admission</h2>
+    <p>Fill the form carefully to apply</p>
+</section>
+
+<section class="form-section">
+    <h2>Admission Form</h2>
+
+    <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+
+        <input type="tel" placeholder="Phone Number" required>
+        <select required>
+            <option value="">Select Course</option>
+            <option>B.Com</option>
+            <option>BBA</option>
+            <option>BCA</option>
+            <option>MBA</option>
+            <option>MCA</option>
+        </select>
+
+        <textarea placeholder="Address"></textarea>
+
+        <button type="submit">Submit Admission</button>
+    </form>
+</section>
+
+</body>
+</html>
